@@ -271,7 +271,8 @@ const Home = () => {
               { id: 'ovmUVyMxTog', title: 'Project Showcase 3' },
               { id: 'fIOVQm6C8Ig', title: 'Project Showcase 4' },
               { id: 'Y-g7beAIqZg', title: 'Project Showcase 5' },
-              { id: 'kn4x8x9ADrQ', title: 'Project Showcase 6' }
+              { id: 'kn4x8x9ADrQ', title: 'Project Showcase 6' },
+              { id: 'GFXLl4F9uHI', title: 'Project Showcase 7' }
             ].map((video, index) => (
               <div key={video.id} className="group">
                 <Card className="overflow-hidden hover:shadow-2xl transition-shadow duration-300">
