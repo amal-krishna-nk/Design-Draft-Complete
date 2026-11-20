@@ -5,6 +5,13 @@ const nextConfig = {
   reactStrictMode: true,
   async redirects() {
     return [
+      // Send www traffic to the canonical non-www host (avoids duplicate URLs in Search Console)
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "www.designdraft.co.in" }],
+        destination: "https://designdraft.co.in/:path*",
+        permanent: true,
+      },
       // Redirect old /portfolio/* URLs to /projects (permanent 301)
       {
         source: "/portfolio",

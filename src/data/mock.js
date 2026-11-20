@@ -254,6 +254,544 @@ export const testimonials = [
 
 export const blogPosts = [
   {
+    id: 13,
+    slug: 'house-plan-drawings-kerala-permit-working-drawings',
+    title: 'House Plan Drawings in Kerala: Every Drawing You Need, From Permit Set to Working Drawings',
+    excerpt: 'Site plan, floor plans, elevations, sections, structural and MEP drawings: what each one is for, who prepares it, and which ones your builder actually needs before work starts on your Kerala home.',
+    content: `# House Plan Drawings in Kerala: What You Need and Why
+
+Most families building a home in Kerala start with one drawing: the floor plan. It shows the rooms, it fits on one sheet, and it's what everyone discusses at the dining table. But a floor plan alone can't get you a building permit, and it certainly can't build a house.
+
+Between the first sketch and the first footing, a house needs a full set of drawings. Some are for the panchayat or municipality. Some are for the mason, the bar bender, the electrician and the plumber. When a set is incomplete, decisions get made on site by whoever happens to be there that day, and that is where most budget overruns and "we didn't plan for this" moments begin.
+
+This guide explains each drawing in a typical residential set, who prepares it, and how to check that yours is complete.
+
+## The full drawing set at a glance
+
+| Drawing | What it shows | Who needs it |
+| --- | --- | --- |
+| Site plan | Plot boundary, house position, setbacks, access road, well, septic tank | Local body, you, the builder |
+| Floor plans | Rooms, walls, doors, windows and dimensions for each floor | Everyone |
+| Elevations | How each side of the house looks, with heights and openings | Local body, builder, you |
+| Sections | A vertical cut through the house: floor levels, roof, stair, slab thickness | Local body, builder |
+| Permit drawings | Plan, elevation, section and site plan to building-rule requirements | Panchayat, municipality or corporation |
+| Working drawings | Fully dimensioned construction drawings, schedules and details | Builder and site supervisor |
+| Structural drawings | Footings, columns, beams, slabs and reinforcement details | Builder, bar bender, structural engineer |
+| Electrical layout | Every switch, socket, light, fan and AC point, plus circuits | Electrician |
+| Plumbing and drainage | Water supply, drainage, rainwater and septic lines | Plumber |
+| 3D views | The finished look of the exterior and key rooms | You, mainly for decisions |
+
+## Site plan
+
+The site plan places the house on your plot. It shows the boundaries, the distance from the house to each boundary and to the road, the gate, the driveway, the well, the septic tank and soak pit, and the rainwater harvesting pit if one is required.
+
+It sounds simple, but this is where many permit problems start. Kerala's building rules set minimum distances from the boundary and the road, limits on how much of the plot can be covered, and a floor area ratio. In Thrissur, many plots are narrow, sloping or next to paddy land, and a design that ignores those limits will come back from the local body. Getting the site plan right first saves redesigning later.
+
+## Floor plans, elevations and sections
+
+These three describe the house itself.
+
+- **Floor plans** show each level from above: walls, rooms, doors, windows, stairs and sizes.
+- **Elevations** show the outside of the house from the front, back and sides, including heights, roof slopes and where each opening falls. Your [front elevation](/blog/kerala-house-front-elevation-designs-2026) is one of these.
+- **Sections** cut through the house vertically. They show the plinth height, floor-to-ceiling heights, slab and roof levels, the staircase and sunshades.
+
+Sections are the drawings families look at least and builders need most. Questions like "how high is the plinth above the road?" and "will water from the road flow into the courtyard during the monsoon?" are answered here.
+
+## Permit drawings
+
+Permit drawings are a version of the above prepared specifically for approval. They must show what the building rules require, including areas, setbacks, heights, parking where required, and the site plan, and be signed by a qualified professional registered for that category of building.
+
+Kerala has moved building permit applications online through the K-SMART system, and in 2025 the state widened the self-certified permit route for smaller homes. The size and height thresholds for that route have been revised more than once, so ask your designer at the start which route your house qualifies for and what inspections follow. Under either route, the drawings have to be accurate, because the house you build is checked against them.
+
+Permit drawings are not construction drawings. A permit set has enough detail for approval, not enough to build from.
+
+## Working drawings
+
+Working drawings are what your builder actually builds from. A good working set includes:
+
+- Fully dimensioned floor plans, with wall thicknesses and centre-line dimensions
+- A door and window schedule listing every opening, its size, sill height and material
+- Enlarged details for toilets, the kitchen and the staircase
+- Flooring layout and patterns, including level differences between rooms and outside
+- Sunshade, parapet and roof details
+- Details of special elements: a nadumuttam, a pergola, built-in seating, a pooja niche
+
+When working drawings are missing, sizes get decided on site. A window ends up 15 cm lower than planned, a toilet door opens against the washbasin, or the kitchen counter clashes with a window sill. None of these are disasters on their own. Together, they are the difference between a house that was designed and a house that just happened.
+
+## Structural drawings
+
+Structural drawings are prepared by a structural engineer, based on the architectural plans and the soil on your plot. They cover footing sizes and depths, columns, plinth beams, beams, slabs, the staircase and lintels, with the exact steel reinforcement for each.
+
+Ask for a soil check before the footing design is finalised, especially on reclaimed land, near paddy fields or on laterite slopes, which are all common around Thrissur. And make sure the structural drawings match the latest architectural plan. A column moved by the architect but not by the engineer is a common and avoidable problem.
+
+## Electrical and plumbing drawings (MEP)
+
+MEP stands for mechanical, electrical and plumbing. For a home, this mostly means two sets of drawings.
+
+**Electrical layout.** Every light, fan, switch board, socket, AC point, TV point, data point, inverter line and solar connection, marked room by room, with the circuits and the main distribution board. Plan this with your furniture layout in front of you. A socket behind the wardrobe or a switch behind an open door is a daily annoyance for decades.
+
+**Plumbing and drainage.** Water supply from the well or mains to the overhead tank and every outlet, hot water lines, waste and soil pipes, inspection chambers, the septic tank and soak pit, and rainwater down pipes. Toilet floor slopes and the position of the floor trap should be shown.
+
+If you plan a modular kitchen, wardrobes or a TV wall, finalise those designs before the electrical and plumbing drawings are frozen. It's much cheaper to move a point on paper than to cut a finished wall. Our [interior design cost guide](/blog/interior-design-cost-thrissur-price-guide) explains why interiors planned early cost less.
+
+## 3D views
+
+3D exterior and interior views are for you, not the builder. They're the easiest way to decide on colours, materials, roof form and window sizes before anything is built. They aren't a substitute for working drawings. A beautiful render with no section or detail behind it is still just a picture.
+
+## How drafting is usually charged
+
+Drafting and drawing services in Kerala are usually priced in one of three ways: a rate per square foot of built-up area, a fixed fee for a defined set, or as part of a full architectural or design-build service. Compare quotes by the list of drawings included, not by the headline rate. A cheap quote often means permit drawings only, which leaves the working, structural and MEP drawings to be sorted out later, usually on site. Our guide to [architect fees in Thrissur](/blog/hiring-architect-thrissur-fees-guide) covers the different fee models in more detail.
+
+## Checklist: is your drawing set complete?
+
+Before construction starts, you should have:
+
+1. A site plan showing setbacks, well, septic tank and drainage
+2. Floor plans for every level, fully dimensioned
+3. All four elevations
+4. At least two sections, one through the staircase
+5. Approved permit drawings and the permit itself
+6. A door and window schedule
+7. Toilet, kitchen and staircase details
+8. Structural drawings signed by the engineer
+9. Electrical layout with every point marked
+10. Plumbing, drainage and rainwater layout
+
+If more than two of these are missing, decisions that should be made on paper will be made on site.
+
+## Getting your drawings done in Thrissur
+
+At Design Draft, our architects, engineers and draughtsmen prepare the complete drawing set in-house, from the site plan and permit drawings to working, structural and MEP drawings. Because our own team also builds from them, the drawings are made to be used on site, not just approved.
+
+If you're planning a house in Irinjalakuda, Chalakudy, Kodungallur or anywhere in Thrissur district, bring your plot details or any plan you already have. [Book a free consultation](/contact), call +91 7736885666, or see our [architectural services in Thrissur](/architects-in-thrissur).`,
+    faqs: [
+      {
+        question: 'What drawings are needed to build a house in Kerala?',
+        answer: 'A complete residential set includes a site plan, floor plans, elevations and sections, permit drawings for the local body, working drawings with door and window schedules and details, structural drawings from an engineer, and electrical and plumbing layouts. Permit drawings alone are not enough to build from.'
+      },
+      {
+        question: 'What is the difference between permit drawings and working drawings?',
+        answer: 'Permit drawings show what the building rules require for approval, such as areas, setbacks and heights. Working drawings are the fully dimensioned construction set the builder uses, with schedules, enlarged details and level information. A house built from permit drawings alone leaves many decisions to be made on site.'
+      },
+      {
+        question: 'Who prepares structural drawings for a house?',
+        answer: 'A structural engineer prepares them, based on the architectural plans and the soil conditions on your plot. They specify footing sizes, columns, beams, slabs and the steel reinforcement for each element.'
+      },
+      {
+        question: 'What are MEP drawings for a house?',
+        answer: 'MEP stands for mechanical, electrical and plumbing. For a home, it mainly means the electrical layout showing every light, switch, socket and AC point, and the plumbing and drainage layout covering water supply, waste lines, rainwater, septic tank and soak pit.'
+      },
+      {
+        question: 'How are drafting services charged in Kerala?',
+        answer: 'Usually as a rate per square foot of built-up area, a fixed fee for a defined drawing set, or as part of a full architectural or design-build service. Compare quotes by the list of drawings included rather than the headline rate.'
+      }
+    ],
+    keywords: [
+      'house plan drawings Kerala',
+      'residential drafting services',
+      'drafting services in Kerala',
+      'architectural drafting service',
+      'building plan drawing near me',
+      'house plan designers in Thrissur',
+      'working drawings house Kerala',
+      'MEP drawings Thrissur',
+      'building permit drawings Kerala',
+      'structural drawings for house'
+    ],
+    author: 'Design Draft Team',
+    date: '2026-11-20',
+    category: 'Architecture',
+    image: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e',
+    readTime: '9 min read',
+    metaTitle: 'House Plan Drawings in Kerala: Permit, Working, Structural & MEP',
+    metaDescription: 'Every drawing a Kerala house needs, from the site plan and permit set to working, structural and MEP drawings, plus a 10-point checklist before work starts.'
+  },
+  {
+    id: 12,
+    slug: 'kerala-house-front-elevation-designs-2026',
+    title: 'Kerala House Front Elevation Designs for 2026: 8 Styles That Suit Our Climate',
+    excerpt: 'Tropical modern, sloped-roof fusion, single-storey wide fronts, laterite cladding and more. Eight front elevation styles trending in Kerala this year, and how to make each one survive the monsoon.',
+    content: `# Kerala House Front Elevation Designs for 2026
+
+The front elevation is the part of your house everyone sees, and it's often what families spend the longest deciding on. It's also where a lot of houses in Kerala go wrong: designs copied from a photo of a house in a dry climate, with flat white walls and big unshaded glass, look stunning for one year and tired after two monsoons.
+
+The good news is that the styles trending in Kerala right now are mostly ones that suit our weather. Here are eight that we're seeing and building around Thrissur, along with what each one needs to look good in year ten as well as on handover day.
+
+## What's changed in 2026
+
+A few patterns stand out in the homes being designed this year:
+
+- **Fusion is the default.** Pure traditional and pure box-modern are both less common. Most families want a modern form with something recognisably Kerala in it: a sloped roof, a tiled section, wood, or a veranda.
+- **Single-storey homes are back.** On plots wide enough, many families are choosing one level with a long, low front instead of a compact two-storey box.
+- **Deep shade over glass.** Large windows are still popular, but with proper overhangs, louvres or screens in front of them.
+- **Natural materials over paint.** Laterite, exposed brick, stone and wood finishes on part of the front, because they age better than painted plaster.
+- **AI-generated ideas.** More families now arrive with elevations they've generated with AI image tools. That's a useful starting point, and we'll come back to how to use it.
+
+## 1. Tropical modern with deep overhangs
+
+Flat or gently sloped roofs, clean lines, and generous projections that shade the walls and windows. The overhangs are not decoration: they keep rain off the walls, cut glare and keep rooms cooler. This style works on almost any plot and suits families who want a modern look without fighting the climate.
+
+**Get it right:** overhangs of at least 60 to 90 cm over windows, with drip moulds on the underside so water doesn't run back to the wall.
+
+## 2. Sloped-roof fusion
+
+A modern box with one or more sloped roof sections, often finished in clay or ceramic tiles on a steel truss. It's the most popular style in Thrissur right now because it reads as both contemporary and Kerala. The slope also sheds heavy rain quickly and the gap under the tiles keeps upper rooms cooler.
+
+**Get it right:** keep the roof pitches consistent across sections, and plan the junction between the flat slab and the sloped roof carefully. That joint is where most leaks start.
+
+## 3. Wide single-storey front
+
+On plots of 10 cents or more, a single-storey house can spread across the width of the plot, giving a long, low elevation with a covered sit-out and a strong horizontal roof line. It's easier for elderly parents, simpler to build, and avoids a staircase entirely.
+
+**Get it right:** a long front can look flat. Break it with a projecting sit-out, a change in roof level or a material change around the entrance.
+
+## 4. Traditional Kerala with a modern plan
+
+Sloping tiled roofs, a wide veranda with round or square pillars, wooden doors and windows, and sometimes a padippura-style gate. Inside, the plan is modern: open living and dining, attached toilets, a proper work area. For families who love the look of a tharavad but need a home for today, this is the answer. Our comparison of [Kerala style and contemporary homes](/blog/kerala-style-home-design-vs-contemporary) covers the trade-offs in detail.
+
+**Get it right:** use treated hardwood or a good engineered alternative for exposed wood, and keep it under the roof line wherever possible.
+
+## 5. Louvres and jaali screens
+
+Vertical aluminium or wooden louvres, perforated metal or terracotta jaali screens across a balcony or stair window. They add privacy from the road, cut the afternoon sun on west-facing fronts and give the elevation texture and depth.
+
+**Get it right:** aluminium louvres in a wood finish need no polishing. Real wood looks better up close but needs regular maintenance in our humidity.
+
+## 6. Laterite, brick and stone cladding
+
+A feature wall or a whole ground floor in laterite cladding, exposed wire-cut brick or natural stone. These materials are local, they hide rain marks rather than show them, and they get better with age instead of worse.
+
+**Get it right:** seal the cladding with a breathable water-repellent coating, and keep it away from places where water collects, such as the base of the wall near the ground.
+
+## 7. Minimal white with wood accents
+
+White or off-white walls with wooden or wood-finish panels, a slim parapet and black window frames. It's clean and timeless, and it photographs beautifully.
+
+**Get it right:** this is the style most affected by the monsoon. Use a good-quality exterior emulsion with anti-algae protection, add drip details at every parapet and sill, and accept that it will need repainting more often than a textured or clad front.
+
+## 8. Courtyard entry and green front
+
+Instead of a door facing the road, the entrance is set back behind a small courtyard, garden or planter, sometimes with a pergola over the path. It gives privacy, a sense of arrival, and a place for plants that softens the whole front.
+
+**Get it right:** plan drainage for the courtyard from the start, and keep planters away from walls unless they're properly waterproofed.
+
+## Design rules that work for any style in Kerala
+
+Whatever style you choose, these details decide whether a front elevation still looks good in ten years:
+
+- **Shade the west and south.** Glass facing the afternoon sun needs overhangs, louvres or trees.
+- **Raise the plinth.** A higher plinth protects against splash-back and road water, and it makes the house look more substantial.
+- **Add drip moulds everywhere.** Under sunshades, sills, parapet copings and slab edges. Without them, rain leaves black streaks down the wall.
+- **Choose colours that forgive.** Light greys, beiges, earth tones and textured finishes hide dust and algae better than bright white.
+- **Design the compound wall and gate with the house.** The gate is seen before the house. Matching the materials ties the whole front together.
+- **Plan lighting.** A few wall washers and uplights make the elevation work at night too.
+
+## Using AI-generated elevations
+
+AI image tools can produce a stunning house front in seconds, and they're a great way to show your designer the mood you want. But treat them as a mood board, not a design. AI images rarely respect your plot size, setbacks, room layout, structure, roof drainage or budget. Many show glass and white walls that would struggle through a single Kerala monsoon.
+
+Bring the images along, and let your designer turn the look into an elevation that works with your actual plan, your plot and Kerala's building rules.
+
+## How much does the elevation add to cost?
+
+The front elevation usually isn't the biggest cost in a house, but choices like cladding, louvres, large glass, complex roof forms and feature lighting do add up. A good designer will show you which elements carry the look and which can be simplified without losing it. For overall budgeting, see our [construction cost guide for Thrissur](/construction-cost-thrissur).
+
+## Design your front elevation with us
+
+At Design Draft, we design and build homes across Thrissur, and our 3D elevation views let you see your house from the road before anything is built. Bring your plot details, your floor plan, or even a few photos or AI images you like. [Book a free consultation](/contact), call +91 7736885666, or see our [exterior and architectural design services](/architects-in-thrissur).`,
+    faqs: [
+      {
+        question: 'Which front elevation style is most popular in Kerala in 2026?',
+        answer: 'Fusion designs that combine a modern form with Kerala elements such as sloped tiled roofs, wood or a veranda are the most common. Tropical modern homes with deep overhangs and wide single-storey fronts are also popular.'
+      },
+      {
+        question: 'Which exterior colours work best for Kerala houses?',
+        answer: 'Light greys, beiges, earth tones and textured finishes hide dust, rain streaks and algae better than bright white. If you choose white, use a quality exterior emulsion with anti-algae protection and add drip details at sills and parapets.'
+      },
+      {
+        question: 'Can I use an AI-generated image as my house elevation?',
+        answer: 'Use it as a mood board, not a final design. AI images rarely account for your plot size, setbacks, room layout, structure, drainage or budget. A designer can adapt the look to a buildable elevation that suits your plan and Kerala building rules.'
+      },
+      {
+        question: 'How do I stop black streaks on my house exterior?',
+        answer: 'Add drip moulds under sunshades, sills, parapet copings and slab edges so rainwater drops clear of the wall, use exterior paint with anti-algae protection, and give the walls enough roof overhang.'
+      },
+      {
+        question: 'Is a single-storey house better than a two-storey house in Kerala?',
+        answer: 'On plots wide enough, a single-storey house is easier for elderly family members, avoids a staircase and can be simpler to build. On smaller plots, a two-storey house usually makes better use of the land.'
+      }
+    ],
+    keywords: [
+      'Kerala house front elevation design',
+      'home front design Kerala',
+      'house front elevation 2026',
+      'exterior design Kerala',
+      'home exterior design Thrissur',
+      'modern house front design',
+      'luxury home exterior design',
+      'single floor house front design Kerala',
+      'facade design for house',
+      'house front wall design Kerala'
+    ],
+    author: 'Design Draft Team',
+    date: '2026-11-20',
+    category: 'Design Trends',
+    image: 'https://images.unsplash.com/photo-1600585154340-be6161a56a0c',
+    readTime: '8 min read',
+    metaTitle: 'Kerala House Front Elevation Designs 2026: 8 Climate-Smart Styles',
+    metaDescription: 'Eight front elevation styles trending in Kerala for 2026, from sloped-roof fusion to tropical modern, and the details that keep them looking good through every monsoon.'
+  },
+  {
+    id: 11,
+    slug: 'low-budget-2bhk-single-floor-house-kerala',
+    title: 'Building a Low-Budget 2BHK Single-Floor House in Kerala: Plan, Costs and Where to Save',
+    excerpt: 'How big a 2BHK really needs to be, what decides the cost, where you can save without regret, and what to do if your budget is smaller than the house you want. A practical guide for first homes in Thrissur.',
+    content: `# Building a Low-Budget 2BHK Single-Floor House in Kerala
+
+A compact 2BHK on one floor is the first home for a lot of families in Thrissur: young couples, parents moving out of a joint family home, NRIs building for their retirement, and families building on a small share of the family plot. It's also one of the most searched house types in Kerala, usually next to a budget figure.
+
+Building small doesn't automatically mean building cheap, and building cheap doesn't have to mean building badly. This guide covers how to size a 2BHK sensibly, what really drives its cost, where you can save, and where you shouldn't.
+
+## How big should a 2BHK be?
+
+The built-up area is the single biggest factor in your budget, so start here.
+
+| Size | Built-up area | What it fits |
+| --- | --- | --- |
+| Compact | About 750 to 900 sq ft | Two bedrooms, one attached and one common toilet, living-dining, kitchen, small sit-out |
+| Comfortable | About 900 to 1,100 sq ft | Adds a work area, both bedrooms with attached toilets, a slightly larger living room |
+| Generous | About 1,100 to 1,300 sq ft | Adds a small study or prayer space, wider sit-out, more storage |
+
+Every extra 100 sq ft adds materials, labour and finishes. A well-planned 900 sq ft house often lives better than a badly planned 1,200 sq ft one, because there are no wasted corridors and no rooms that are too big to furnish.
+
+## What it costs in 2026
+
+Construction costs in Kerala have risen steadily, and budget-level construction in 2026 is commonly quoted at around ₹1,800 to ₹2,200 per sq ft, with standard and premium finishes well above that. Treat any figure you see online, including these, as a starting point: your plot, soil, design and specification will move it.
+
+It also helps to know what a per square foot rate usually leaves out:
+
+- Compound wall and gate
+- Well, borewell or water connection
+- Electricity connection and transformer charges, if any
+- Septic tank and soak pit, if not included
+- Permit fees and drawings
+- Modular kitchen, wardrobes and other interiors
+- Landscaping, paving and the driveway
+
+On a small house, these items are a bigger share of the total than on a large one, so ask for them to be listed separately. Our [construction cost estimation guide](/blog/construction-cost-estimation-guide-thrissur) explains how a full budget is built up.
+
+## What about a "6 lakh" or "10 lakh" house?
+
+Searches for very low budget house plans are common, and it's worth being honest about them. At current material and labour prices, a budget of ₹6 lakh covers only a few hundred square feet of basic construction. Very low budgets usually work in one of three ways:
+
+- **A very small house built well,** with room to extend later
+- **Building in phases:** the structure, roof and essential rooms first, with finishes and the second bedroom completed later
+- **Government support** for eligible families, such as the LIFE Mission in Kerala or the PMAY-Urban 2.0 interest subsidy on home loans in urban areas
+
+If a builder promises a complete 2BHK at a price far below everyone else's, look closely at the specification list. The savings are usually in the steel, cement, waterproofing, wiring or plumbing, which are exactly the things you can't see or fix later.
+
+## A layout that saves money
+
+A few planning decisions make a small house cheaper to build and nicer to live in:
+
+- **Keep the shape simple.** A rectangle or near-rectangle uses the least wall, foundation and roof for the area.
+- **Group the wet areas.** Put the kitchen, work area and toilets next to or back-to-back with each other. Shorter plumbing runs save money now and leak less later.
+- **Combine living and dining.** One larger room feels more spacious than two small ones and saves a wall.
+- **Avoid corridors.** Every metre of passage is area you pay for but can't use.
+- **Plan for a future floor.** If you may add an upper floor later, design the foundation, columns and staircase position for it now. It costs a little more today and saves demolishing later.
+
+## Where you can save
+
+- **Roof:** A sloped roof with a steel truss and tiles can cost less than a full concrete slab on a single-storey house, and keeps rooms cooler. If you plan a future upper floor, you'll need a slab, though.
+- **Walls:** Laterite or good-quality concrete blocks are economical and widely available around Thrissur.
+- **Flooring:** Standard-size vitrified tiles in a neutral colour cost less than large-format or premium tiles and are easier to replace.
+- **Doors and windows:** Good-quality steel or UPVC frames cost less than hardwood and don't need polishing.
+- **Interiors:** Do the kitchen and essential storage first. False ceilings, panelling and decor can come later. See our [interior design cost guide](/blog/interior-design-cost-thrissur-price-guide) for how to phase it.
+- **Elevation:** A simple, well-proportioned front with one feature material looks better than a busy one, and costs less. Our [front elevation guide](/blog/kerala-house-front-elevation-designs-2026) has ideas that suit small homes.
+
+## Where you should not save
+
+- **Foundation and structure.** Use the steel and cement specified by the structural engineer, from known brands.
+- **Waterproofing.** The roof, toilets, sunshades and the plinth need proper waterproofing. A leak repaired later costs many times more than doing it right. Our guide to [monsoon-proof construction](/blog/monsoon-proof-house-construction-kerala) explains what to insist on.
+- **Wiring and plumbing.** Use branded wires, MCBs and pipes. They're hidden in the walls and very expensive to replace.
+- **Drainage around the house.** Slope the ground away from the walls and plan where rainwater goes.
+
+## Contract type matters on a small budget
+
+On a tight budget, a fixed-price turnkey contract protects you from material price rises during construction. A labour contract can cost less on paper but leaves you buying materials and managing the site. Our comparison of [labour contracts and turnkey construction](/blog/labour-contract-vs-turnkey-construction-kerala) explains the trade-offs.
+
+## Plan your 2BHK with us
+
+At Design Draft, we design and build homes of every size across Thrissur district, including compact first homes in Irinjalakuda, Chalakudy, Kodungallur and nearby areas. Tell us your plot size and your budget, and we'll tell you honestly what's possible, with an itemised estimate you can compare against any other quote. [Book a free consultation](/contact) or call +91 7736885666.`,
+    faqs: [
+      {
+        question: 'How many square feet is a 2BHK house in Kerala?',
+        answer: 'A compact 2BHK is usually around 750 to 900 sq ft. A comfortable one with two attached toilets and a work area is around 900 to 1,100 sq ft, and a generous one with a study or prayer space can reach 1,100 to 1,300 sq ft.'
+      },
+      {
+        question: 'What is the cost of construction per sq ft in Kerala in 2026?',
+        answer: 'Budget-level construction is commonly quoted around ₹1,800 to ₹2,200 per sq ft in 2026, with standard and premium specifications higher. The rate usually excludes the compound wall, water and electricity connections, permits and interiors, so ask for an itemised estimate.'
+      },
+      {
+        question: 'Can I build a house for 6 lakh in Kerala?',
+        answer: 'At current prices, ₹6 lakh covers only a few hundred square feet of basic construction. Families on very low budgets usually build a very small house with room to extend, build in phases, or use support such as the LIFE Mission or the PMAY-Urban 2.0 interest subsidy if eligible.'
+      },
+      {
+        question: 'Is a sloped roof cheaper than a concrete slab?',
+        answer: 'On a single-storey house, a steel truss with tiles can cost less than a full concrete slab and keeps rooms cooler. If you plan to add an upper floor later, you need a concrete slab designed for it.'
+      },
+      {
+        question: 'Where should I not cut costs when building a small house?',
+        answer: 'Do not save on the foundation and structure, waterproofing, wiring, plumbing or drainage. These are hidden in the building and are very expensive to fix later.'
+      }
+    ],
+    keywords: [
+      '2 bhk single floor house design Kerala',
+      'low budget house Kerala',
+      'low cost house builders in Thrissur',
+      'small house plan Kerala',
+      'construction cost per sq ft Kerala 2026',
+      'average cost to build a house Kerala',
+      '6 lakh home plan',
+      'budget home construction Thrissur',
+      'house building cost Kerala',
+      'first home construction Thrissur'
+    ],
+    author: 'Design Draft Team',
+    date: '2026-11-20',
+    category: 'Construction Guide',
+    image: 'https://images.unsplash.com/photo-1560518883-ce09059eeffa',
+    readTime: '8 min read',
+    metaTitle: 'Low-Budget 2BHK Single-Floor House in Kerala: Plan & Cost Guide',
+    metaDescription: 'How big a 2BHK should be, what it costs to build in Kerala in 2026, where to save and where not to, and options when your budget is tight.'
+  },
+  {
+    id: 10,
+    slug: 'old-house-renovation-thrissur-renovate-or-rebuild',
+    title: 'Old House Renovation in Thrissur: Renovate or Rebuild, and What to Fix First',
+    excerpt: 'Should you renovate your old Kerala home or knock it down and start again? How to decide, what to inspect first, which jobs need a permit, and how to plan a renovation in phases without wasting money.',
+    content: `# Old House Renovation in Thrissur: Renovate or Rebuild?
+
+Many families in Thrissur live in, or have inherited, a house that's 25, 40 or even 80 years old. The roof leaks in places, the wiring trips in heavy rain, the kitchen is dark and small, and the toilets are outside the main house. The question is always the same: is it worth renovating, or should we demolish and build new?
+
+There's no single answer, but there is a sensible way to decide. This guide walks through it, along with what to inspect first and how to plan the work.
+
+## Renovate or rebuild: how to decide
+
+| Renovation usually makes sense when | Rebuilding usually makes sense when |
+| --- | --- |
+| The foundation and main walls are sound | There are major cracks, settlement or a weak foundation |
+| The layout mostly works and needs changes, not a redesign | The layout doesn't suit how you live and would need to change completely |
+| The house has character or emotional value worth keeping | Most of the structure would have to be replaced anyway |
+| You want to keep living there during the work | You need a larger house than the plot and structure can support |
+| You need the work done in phases | Renovation estimates come close to the cost of new construction |
+
+The last point matters most. Once you add the hidden work in an old house, such as new wiring, plumbing, waterproofing and structural repairs, a major renovation can cost nearly as much as rebuilding. If the estimates are close, a new house usually gives you better value, because everything is new and designed together.
+
+## Inspect before you plan
+
+Before designing anything, have the house checked properly. These are the things we look at first in older Kerala homes:
+
+- **Foundation and walls.** Cracks, especially diagonal ones near doors and windows, settlement, and dampness rising from the ground. Older laterite or rubble foundations are often fine but need checking.
+- **Roof.** Termite damage in wooden rafters and purlins, broken or displaced tiles, and leaks in concrete slabs. Many older roofs need the timber replaced or a switch to a steel truss.
+- **Termites.** Look for mud tubes on walls and damage in door frames, cupboards and roof timber. Treat the whole house before renovation, not after.
+- **Wiring.** Old houses often have undersized wiring, no earthing, no MCBs and too few sockets. In most cases, complete rewiring is the safest choice.
+- **Plumbing.** Old GI pipes rust from inside and reduce water pressure. Replacing them with CPVC or UPVC lines is usually part of any serious renovation.
+- **Dampness and leaks.** Find the source first: the roof, the sunshade, a toilet above, or ground moisture. Covering damp patches with new paint or tiles just hides the problem.
+
+This inspection gives you a list of what must be fixed, what should be fixed, and what's optional. That list is the base of your budget.
+
+## Which renovations need a permit?
+
+As a general rule in Kerala, work that changes the structure or the built-up area needs a permit from the local body: adding a floor or a room, extending the house, or changing the main structure. Repainting, re-tiling, replacing doors and windows in the same openings, rewiring and replacing fittings typically don't.
+
+The rules and the online process through K-SMART have been updated recently, so confirm with your designer or the panchayat or municipality before starting anything structural. An unapproved extension can cause problems later when selling, taking a loan or getting the house regularised.
+
+## What families are renovating most
+
+These are the projects we're asked about most often around Thrissur:
+
+- **Kitchens.** Turning a dark, closed kitchen into an open or semi-open kitchen with a modular layout and a separate work area. See our [interior design cost guide](/blog/interior-design-cost-thrissur-price-guide) for how kitchens are priced.
+- **Bathrooms.** Moving toilets inside, adding attached bathrooms to bedrooms, and replacing old fittings with proper waterproofing underneath.
+- **Roofs.** Replacing termite-damaged timber with a steel truss and re-laying tiles, or adding a truss roof over a leaking flat slab.
+- **Adding a floor.** Only possible if the foundation and walls can take it, which needs a structural check first.
+- **Opening up the plan.** Removing walls to join the living and dining rooms. Some of these walls carry load, so get structural advice before breaking anything.
+- **Restoring traditional homes.** Keeping the tiled roof, wooden pillars and nadumuttam of an old tharavad while adding modern toilets, wiring and a functional kitchen.
+
+## Plan the work in the right order
+
+Renovations go wrong when the visible work is done before the hidden work. A sensible order is:
+
+1. Structural repairs and termite treatment
+2. Roof repairs or replacement
+3. Rewiring and new plumbing lines
+4. Waterproofing of the roof, toilets and sunshades
+5. Plastering and wall repairs
+6. Flooring
+7. Doors, windows and fittings
+8. Interiors, painting and finishing
+
+If you're renovating in phases, finish complete stages rather than doing a little of everything. New flooring laid before the plumbing is redone often has to be broken again.
+
+## How to budget a renovation
+
+Renovation costs vary far more than new construction, because every old house is different. Two things help keep the budget under control:
+
+- **Base the estimate on the inspection.** A quote given before anyone has checked the roof, wiring and walls is a guess.
+- **Keep a contingency.** Old houses hide surprises behind plaster and under floors. Keep a reserve of 15 to 25 percent of the estimate, more for very old houses.
+
+## Living in the house during renovation
+
+It's possible for smaller jobs, especially if the work is done one area at a time. For a full renovation involving the roof, wiring and plumbing, most families find it easier and faster to move out for a few months. If you're staying, plan a working kitchen and one usable bathroom for every phase.
+
+## Renovate with us
+
+At Design Draft, our architects and engineers inspect the house, tell you honestly whether renovation or rebuilding makes more sense, and our own team carries out the work, from structural repairs and roofing to kitchens, bathrooms and interiors. We work across Thrissur district, including Irinjalakuda, Chalakudy, Kodungallur and Kunnamkulam.
+
+[Book a free site visit](/contact) or call +91 7736885666. If you decide to rebuild, our guide to [choosing the right builder in Thrissur](/blog/how-to-choose-right-builder-thrissur) is a good place to start.`,
+    faqs: [
+      {
+        question: 'Is it cheaper to renovate or rebuild an old house in Kerala?',
+        answer: 'Renovation is usually cheaper when the foundation and walls are sound and the layout mostly works. If the house needs new wiring, plumbing, roofing, waterproofing and structural repairs together, a major renovation can approach the cost of rebuilding, and a new house often gives better value.'
+      },
+      {
+        question: 'Do I need a permit to renovate my house in Kerala?',
+        answer: 'Work that changes the structure or the built-up area, such as adding a floor or a room, generally needs a permit from the local body. Repainting, re-tiling, rewiring and replacing fittings usually do not. Confirm with your designer or local body before starting structural work.'
+      },
+      {
+        question: 'Can I add a floor to an old house?',
+        answer: 'Only if the existing foundation and walls can carry the extra load. A structural engineer should check the foundation, walls and roof slab before you design an upper floor.'
+      },
+      {
+        question: 'How much contingency should I keep for a renovation?',
+        answer: 'Keep 15 to 25 percent of the estimate as a reserve, and more for very old houses. Old buildings often hide problems behind plaster and under floors that only show up once work begins.'
+      },
+      {
+        question: 'What should be done first in a house renovation?',
+        answer: 'Start with structural repairs and termite treatment, then the roof, wiring and plumbing, then waterproofing. Flooring, doors, interiors and painting should come last so they are not damaged by hidden work.'
+      }
+    ],
+    keywords: [
+      'house renovation Thrissur',
+      'old house renovation Kerala',
+      'home renovation Thrissur',
+      'renovate or rebuild house Kerala',
+      'kitchen renovation Thrissur',
+      'bathroom renovation near me',
+      'room renovation near me',
+      'house renovation architect',
+      'tharavad renovation',
+      'renovation permit Kerala'
+    ],
+    author: 'Design Draft Team',
+    date: '2026-11-20',
+    category: 'Construction Tips',
+    image: 'https://images.unsplash.com/photo-1581858726788-75bc0f6a952d',
+    readTime: '8 min read',
+    metaTitle: 'Old House Renovation in Thrissur: Renovate or Rebuild?',
+    metaDescription: 'How to decide whether to renovate or rebuild an old Kerala home, what to inspect first, which jobs need a permit, and how to plan the work in phases.'
+  },
+  {
     id: 9,
     slug: 'interior-design-cost-thrissur-price-guide',
     title: 'Interior Design Cost in Thrissur: A Room-by-Room Guide to Planning Your Budget',

@@ -18,6 +18,10 @@ export default function BlogPage() {
           "monsoon proof house Kerala",
           "interior design cost Thrissur",
           "architect fees Thrissur",
+          "house plan drawings Kerala",
+          "Kerala house front elevation design",
+          "low budget 2BHK house Kerala",
+          "old house renovation Thrissur",
         ]}
       />
       <Blog />
