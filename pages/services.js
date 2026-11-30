@@ -16,7 +16,7 @@ const SERVICES_SCHEMA = {
         description: "Custom architectural planning for residential and commercial buildings in Thrissur, Kerala. Includes 3D visualization, Vastu-compliant designs, and structural engineering.",
         provider: { "@type": "LocalBusiness", name: "Design Draft", url: "https://designdraft.co.in" },
         areaServed: "Thrissur, Kerala",
-        url: "https://designdraft.co.in/services#architectural-design",
+        url: "https://designdraft.co.in/services/architectural-design",
       },
     },
     {
@@ -28,7 +28,7 @@ const SERVICES_SCHEMA = {
         description: "Customized interior design services for homes and commercial spaces in Thrissur, Kerala. Modern and classic themes, smart home integration.",
         provider: { "@type": "LocalBusiness", name: "Design Draft", url: "https://designdraft.co.in" },
         areaServed: "Thrissur, Kerala",
-        url: "https://designdraft.co.in/services#interior-design",
+        url: "https://designdraft.co.in/services/interior-design",
       },
     },
     {
@@ -40,7 +40,7 @@ const SERVICES_SCHEMA = {
         description: "Facade design and elevation planning for homes and commercial buildings in Thrissur. Weather-resistant, contemporary and traditional styles.",
         provider: { "@type": "LocalBusiness", name: "Design Draft", url: "https://designdraft.co.in" },
         areaServed: "Thrissur, Kerala",
-        url: "https://designdraft.co.in/services#exterior-design",
+        url: "https://designdraft.co.in/services/exterior-design",
       },
     },
     {
@@ -52,7 +52,7 @@ const SERVICES_SCHEMA = {
         description: "Turnkey construction and contracting services in Thrissur, Kerala. Residential and commercial projects completed on time and within budget.",
         provider: { "@type": "LocalBusiness", name: "Design Draft", url: "https://designdraft.co.in" },
         areaServed: "Thrissur, Kerala",
-        url: "https://designdraft.co.in/services#construction-contracting",
+        url: "https://designdraft.co.in/services/construction-contracting",
       },
     },
     {
@@ -64,7 +64,7 @@ const SERVICES_SCHEMA = {
         description: "End-to-end construction project management in Thrissur. Vendor management, quality control, and timeline adherence for residential and commercial projects.",
         provider: { "@type": "LocalBusiness", name: "Design Draft", url: "https://designdraft.co.in" },
         areaServed: "Thrissur, Kerala",
-        url: "https://designdraft.co.in/services#project-management",
+        url: "https://designdraft.co.in/services/project-management",
       },
     },
     {
@@ -76,7 +76,7 @@ const SERVICES_SCHEMA = {
         description: "Complete landscape design and installation services in Thrissur, Kerala. Garden design, water features, outdoor lighting, and maintenance.",
         provider: { "@type": "LocalBusiness", name: "Design Draft", url: "https://designdraft.co.in" },
         areaServed: "Thrissur, Kerala",
-        url: "https://designdraft.co.in/services#landscaping",
+        url: "https://designdraft.co.in/services/landscaping",
       },
     },
   ],

@@ -8,7 +8,7 @@ const HOME_SCHEMA = [
     "@type": "Organization",
     name: "Design Draft",
     url: "https://designdraft.co.in",
-    logo: "https://designdraft.co.in/favicon.png",
+    logo: "https://designdraft.co.in/logo.png",
     foundingDate: "1998",
     description: "Thrissur's leading builders, architects and developers since 1998.",
     contactPoint: {
@@ -36,11 +36,6 @@ const HOME_SCHEMA = [
     "@type": "WebSite",
     name: "Design Draft",
     url: "https://designdraft.co.in",
-    potentialAction: {
-      "@type": "SearchAction",
-      target: "https://designdraft.co.in/blog?q={search_term_string}",
-      "query-input": "required name=search_term_string",
-    },
   },
   {
     "@context": "https://schema.org",

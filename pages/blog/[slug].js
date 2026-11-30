@@ -39,7 +39,7 @@ export default function BlogSlugPage({ post }) {
           url: SITE_URL,
           logo: {
             "@type": "ImageObject",
-            url: `${SITE_URL}/favicon.png`,
+            url: `${SITE_URL}/logo.png`,
           },
         },
         datePublished: post.date,

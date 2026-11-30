@@ -13,9 +13,9 @@ const BASE_LOCAL_BUSINESS_SCHEMA = {
   telephone: "+917736885666",
   email: "info@designdraft.co.in",
   foundingDate: "1998",
-  priceRange: "INR",
-  image: `${SITE_URL}/favicon.png`,
-  logo: `${SITE_URL}/favicon.png`,
+  priceRange: "₹₹",
+  image: `${SITE_URL}/og-image.png`,
+  logo: `${SITE_URL}/logo.png`,
   address: {
     "@type": "PostalAddress",
     streetAddress: "Design Draft Designers & Developers, Irinjalakuda",
@@ -63,7 +63,7 @@ export default function Seo({
   description,
   path = "/",
   keywords = [],
-  image = "https://images.unsplash.com/photo-1544984243-ec57ea16fe25",
+  image = `${SITE_URL}/og-image.png`,
   schema = null,
   type = "website",
 }) {
@@ -91,6 +91,9 @@ export default function Seo({
       <meta property="og:description" content={description} />
       <meta property="og:url" content={canonical} />
       <meta property="og:image" content={image} />
+      {image.endsWith("/og-image.png") && <meta property="og:image:width" content="1200" />}
+      {image.endsWith("/og-image.png") && <meta property="og:image:height" content="630" />}
+      <meta property="og:image:alt" content={title} />
       <meta property="og:site_name" content={companyInfo.name} />
       <meta property="og:locale" content="en_IN" />
 

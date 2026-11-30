@@ -184,7 +184,7 @@ const Home = () => {
                     {service.title}
                   </h3>
                   <p className="text-gray-600 text-sm leading-relaxed">{service.shortDescription}</p>
-                  <Link to={`/services#${service.slug}`}>
+                  <Link to={`/services/${service.slug}`}>
                     <Button
                       variant="ghost"
                       className="text-orange-500 hover:text-orange-600 p-0 h-auto font-semibold"

@@ -61,7 +61,11 @@ const Services = () => {
                 <div className="inline-block px-4 py-1.5 bg-orange-100 rounded-full">
                   <span className="text-orange-600 text-sm font-semibold">Service {index + 1}</span>
                 </div>
-                <h3 className="text-3xl md:text-4xl font-bold text-gray-900">{service.title}</h3>
+                <h3 className="text-3xl md:text-4xl font-bold text-gray-900">
+                  <Link to={`/services/${service.slug}`} className="hover:text-orange-500 transition-colors">
+                    {service.title}
+                  </Link>
+                </h3>
                 <p className="text-lg text-gray-600 leading-relaxed">{service.fullDescription}</p>
 
                 {/* Features */}
@@ -74,12 +78,19 @@ const Services = () => {
                   ))}
                 </div>
 
-                <Link to="/contact">
-                  <Button size="lg" className="bg-blue-900 hover:bg-blue-800 text-white mt-4">
-                    Request Quote
-                    <ArrowRight className="ml-2 h-5 w-5" />
-                  </Button>
-                </Link>
+                <div className="flex flex-wrap gap-3 mt-4">
+                  <Link to={`/services/${service.slug}`}>
+                    <Button size="lg" className="bg-blue-900 hover:bg-blue-800 text-white">
+                      {service.title} Details
+                      <ArrowRight className="ml-2 h-5 w-5" />
+                    </Button>
+                  </Link>
+                  <Link to="/contact">
+                    <Button size="lg" variant="outline" className="border-blue-900 text-blue-900 hover:bg-blue-50">
+                      Request Quote
+                    </Button>
+                  </Link>
+                </div>
               </div>
 
               {/* Image */}

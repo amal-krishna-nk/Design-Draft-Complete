@@ -3,7 +3,8 @@ import { useParams, Link, useNavigate } from 'react-router-dom';
 import { Calendar, Clock, User, ArrowLeft, ArrowRight } from 'lucide-react';
 import { Button } from '../components/ui/button';
 import { Card, CardContent } from '../components/ui/card';
-import { blogPosts } from '../data/mock';
+import { blogPosts, services } from '../data/mock';
+import { servicesForPost } from '../data/servicePages';
 
 // Renders **bold** and [text](url) inside a line of post content
 const renderInline = (text) => {
@@ -221,6 +222,28 @@ const BlogPost = () => {
                     <p className="text-gray-700 leading-relaxed">{faq.answer}</p>
                   </div>
                 ))}
+              </div>
+            </section>
+          )}
+
+          {/* Related services */}
+          {servicesForPost(post.slug).length > 0 && (
+            <section className="mt-12 rounded-lg border border-gray-200 p-6">
+              <h2 className="text-2xl font-bold text-gray-900 mb-2">Need help with this?</h2>
+              <p className="text-gray-600 mb-4">Our team in Thrissur can take this on for you:</p>
+              <div className="flex flex-wrap gap-3">
+                {servicesForPost(post.slug).map((slug) => {
+                  const service = services.find((s) => s.slug === slug);
+                  return (
+                    <Link
+                      key={slug}
+                      to={`/services/${slug}`}
+                      className="rounded-md border border-orange-200 bg-orange-50 px-4 py-2 font-semibold text-gray-900 hover:bg-orange-100"
+                    >
+                      {service.title} in Thrissur →
+                    </Link>
+                  );
+                })}
               </div>
             </section>
           )}

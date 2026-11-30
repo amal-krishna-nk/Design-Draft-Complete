@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Seo from "@/components/Seo";
 import { buildLocalSeoSchemas, localSeoRelatedLinks } from "@/data/localSeoPages";
+import { services } from "@/data/mock";
 
 export default function LocalSeoLandingPage({ page }) {
   const schemas = buildLocalSeoSchemas(page);
@@ -91,6 +92,21 @@ export default function LocalSeoLandingPage({ page }) {
                   <summary className="cursor-pointer font-semibold text-gray-900">{faq.question}</summary>
                   <p className="mt-3 leading-relaxed text-gray-700">{faq.answer}</p>
                 </details>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-14 border-t border-gray-200 pt-10">
+            <h2 className="text-2xl font-bold text-gray-900 md:text-3xl">Our Services</h2>
+            <div className="mt-6 flex flex-wrap gap-3">
+              {services.map((service) => (
+                <Link
+                  key={service.slug}
+                  href={`/services/${service.slug}`}
+                  className="rounded-md border border-orange-200 bg-orange-50 px-4 py-2 text-gray-900 hover:bg-orange-100"
+                >
+                  {service.title}
+                </Link>
               ))}
             </div>
           </div>
